@@ -1,0 +1,6 @@
+{
+  "name": "SubGlass — Quản lý gói đăng ký",
+  "description": "Ứng dụng theo dõi và quản lý các gói đăng ký cá nhân theo phong cách Liquid Glass.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
